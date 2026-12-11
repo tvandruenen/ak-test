@@ -1,0 +1,6 @@
+{
+  "name": "AK Examencoach — vmbo Aardrijkskunde",
+  "description": "Interactieve oefenwebapp voor het vmbo-examen aardrijkskunde op niveau basis, kader en gl/tl, met directe feedback, hints, kaart- en grafiekvragen en lokaal docentbeheer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
