@@ -17,7 +17,7 @@ Met de meegeleverde workflow in `.github/workflows/deploy.yml` bouwt GitHub de a
 ## Lokaal testen op je eigen computer
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run dev
 ```
 
